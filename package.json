@@ -1,0 +1,45 @@
+{
+  "name": "murmur",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.1.2",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "infra:up": "docker-compose up -d --wait",
+    "infra:down": "docker-compose down",
+    "infra:reset": "docker-compose down -v",
+    "infra:logs": "docker-compose logs -f kafka redis",
+    "infra:ps": "docker-compose ps",
+    "infra:topic": "docker-compose exec kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --describe --topic murmur.swarm.events"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.81",
+    "@openrouter/ai-sdk-provider": "^2.9.0",
+    "ai": "^6.0.195",
+    "ioredis": "^5.8.2",
+    "kafkajs": "^2.2.4",
+    "next": "16.2.7",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-markdown": "^10.1.0",
+    "reactflow": "^11.11.4",
+    "remark-gfm": "^4.0.1",
+    "zod": "^4.4.3",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.7",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  }
+}
