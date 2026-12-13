@@ -1,6 +1,8 @@
 {
   "name": "murmur",
   "version": "0.1.0",
+  "contributors": ["Aditya Singh (https://github.com/adityasinghmann)"],
+  "repository": "github:adityasinghmann/murmur",
   "private": true,
   "packageManager": "pnpm@11.1.2",
   "scripts": {

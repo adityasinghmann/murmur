@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://murmur-self.vercel.app">
-    <img src="https://img.shields.io/badge/✦_LIVE_DEMO-Launch_Murmur-8B5CF6?style=for-the-badge" alt="Launch live Murmur demo" />
+  <a href="https://github.com/adityasinghmann/murmur">
+    <img src="https://img.shields.io/badge/GitHub-View_repository-8B5CF6?style=for-the-badge" alt="View Murmur on GitHub" />
   </a>
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-2563EB?style=for-the-badge" alt="MIT License" />
@@ -40,7 +40,7 @@ Murmur is an interactive workspace for coordinating specialist AI agents. Give i
 
 While the swarm works, Murmur streams the activity to a live **React Flow** graph: watch agents appear, follow their connections, inspect their output, and see validation feedback as it happens.
 
-**[Try the live demo →](https://murmur-self.vercel.app)**
+**[View the source on GitHub →](https://github.com/adityasinghmann/murmur)**
 
 ## What makes Murmur different
 
