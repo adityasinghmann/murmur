@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  Contributor — <a href="https://github.com/adityasinghmann"><strong>Aditya Singh</strong></a>
+  Sole developer of this version — <a href="https://github.com/adityasinghmann"><strong>Aditya Singh Maan</strong></a>
 </p>
 
 ---
